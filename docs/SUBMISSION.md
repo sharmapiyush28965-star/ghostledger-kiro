@@ -7,8 +7,9 @@ links "to be created". All links below are now live and verified.
 ## Checklist — what is done, what is left
 
 - [x] Public GitHub repo: https://github.com/sharmapiyush28965-star/ghostledger-kiro
-  — verified live 2026-11-13, Public, main, commit 491852d7, MIT LICENSE,
-  `.kiro/` at root, 47 files pushed.
+  — verified live 2026-12-01, Public, main, commit 72f08b13, MIT LICENSE,
+  `.kiro/` at root, 52 files pushed (47 original + SUBMISSION.md,
+  YOUTUBE_UPLOAD.md, session-14/15/16 transcripts).
 - [x] Working app: https://ghostledger-kiro.vercel.app/ — verified HTTP 200 on 2026-11-06.
 - [x] Demo video: `video-work/ghostledger-demo-v2.mp4`, 115.5 seconds (< 3 min),
   1280x720, real Playwright screen recording of the NEW (redesigned) UI +

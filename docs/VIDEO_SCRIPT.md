@@ -3,7 +3,10 @@
 # Total target: ~2:30. Speak slowly. Show, don't just tell.
 # Adapted from the old (Muse-built) script for the Kiro-built version:
 # 61 tests (was 19), built with live kiro-cli chat v3, claude-haiku-4.5,
-# sessions 05–12. Sample numbers verified in docs/VERIFICATION.md.
+# sessions 05–16. Sample numbers verified in docs/VERIFICATION.md.
+# v2 (2026-12-01): re-recorded after the UI redesign (sessions 14–16);
+# narration seg5 updated to sessions five to sixteen + redesign mention.
+# v2 video: ghostledger-demo-v2.mp4, 115.5 sec, 1280x720.
 
 ## 0:00–0:16 — Hook (show the hero, not your face)
 "Mint is dead. Intuit shut it down on the first of January, 2024, and 3.6
@@ -39,7 +42,8 @@ stored as integer cents, so totals always balance."
 "I built it spec-first with Kiro — requirements, design, and tasks in
 dot-kiro specs, steering docs, hooks that run the tests on save, and
 property-based tests. Sixty-one tests, zero failures, all written and run
-with the live Kiro agent. Sessions five to twelve, in Kiro's v3 mode."
+with the live Kiro agent. Sessions five to sixteen, in Kiro's version 3
+mode — including a full redesign of the interface to a modern, 2026 look."
 [Show the dashboard; on-screen text: "Built with Kiro • 61 tests,
 0 failures".]
 

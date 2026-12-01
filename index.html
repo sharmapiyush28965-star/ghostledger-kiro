@@ -5,13 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GhostLedger — Private Offline Budget Tracking</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C8 2 5 5 5 9v11l2.5-2 2.5 2 2-2 2 2 2.5-2 2.5 2V9c0-4-3-7-7-7z' fill='%23A78BFA'/%3E%3Ccircle cx='9' cy='10' r='1.3' fill='%2312101A'/%3E%3Ccircle cx='15' cy='10' r='1.3' fill='%2312101A'/%3E%3C/svg%3E" type="image/svg+xml">
 </head>
 <body>
   <header class="gl-header">
     <div class="gl-header-content">
-      <h1>GhostLedger</h1>
-      <p class="gl-tagline">Mint, the free budgeting app 3.6 million people used, shut down 1 Jan 2024. GhostLedger brings it back as a private offline tracker.</p>
-      <span class="gl-badge">100% offline • 0 network requests</span>
+      <div class="gl-header-left">
+        <div class="gl-header-mark">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ghostGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" style="stop-color:#A78BFA;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#7F5AF0;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+            <path d="M12 2C8 2 5 5 5 9v11l2.5-2 2.5 2 2-2 2 2 2.5-2 2.5 2V9c0-4-3-7-7-7z" fill="url(#ghostGradient)"/>
+            <circle cx="9" cy="10" r="1.3" fill="#12101A"/>
+            <circle cx="15" cy="10" r="1.3" fill="#12101A"/>
+          </svg>
+        </div>
+        <div class="gl-header-title-group">
+          <h1>GhostLedger</h1>
+          <p class="gl-tagline">Private, offline money tracker. No login, no cloud, no fees.</p>
+        </div>
+      </div>
+      <span class="gl-badge">🔒 100% offline • 0 network requests</span>
     </div>
   </header>
 

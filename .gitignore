@@ -13,3 +13,6 @@ node_modules/
 .vim
 
 # Note: .kiro/ is committed on purpose — it contains specs, steering, hooks, and agents
+
+# Verification screenshots (binary PNGs, local evidence only — not for the repo)
+docs/verification/

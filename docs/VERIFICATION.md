@@ -200,3 +200,38 @@ browser was available on the VM):
 | MIT LICENSE | Yes | ✅ PASS |
 
 **Overall:** READY FOR SUBMISSION. ✅
+
+---
+
+## Addendum — UI redesign verification, 2026-12-01
+
+The UI was redesigned to a modern 2026 standard in real Kiro sessions 14–16
+(v3, claude-haiku-4.5; transcripts in `docs/kiro-sessions/`, log in
+`docs/KIRO_SESSION_LOG.md`). Only `index.html` and `styles.css` changed
+(plus the `.kiro/specs/ghostledger/design.md` spec note); `engine.js` and
+`app.js` are untouched (verified by git diff). All element ids/classes
+`app.js` depends on are preserved.
+
+| Criterion | Result | Status |
+|-----------|--------|--------|
+| Tests after redesign (`node --test`) | 61/0 | ✅ PASS |
+| jsdom UI smoke test (re-run, jsdom reinstalled) | 22/0 | ✅ PASS |
+| Network isolation (fetch calls) | 0 | ✅ PASS |
+| Remote resources (fonts/CDN/@import) | 0 (only SVG xmlns) | ✅ PASS |
+| Sample invariants (180 txns, 0 skipped, income $19,200.00) | hold | ✅ PASS |
+| Ghosts $78.96/mo ($947.52/yr), 11 recurring, $361.42/mo total | hold | ✅ PASS |
+| Real Playwright browser check (Chromium, desktop 1280x800 + mobile 390x844) | all flows pass | ✅ PASS |
+| Console errors in real browser | 0 | ✅ PASS |
+| Export CSV download | ghostledger-export.csv | ✅ PASS |
+| Mobile horizontal overflow | none | ✅ PASS |
+| Screenshots | `docs/verification/` (11 PNGs, desktop + mobile) | ✅ |
+
+Defects found by the real-browser screenshots and fixed in sessions 15–16:
+broken ghost logo SVG (now a clean filled ghost), ghost-card Count row
+wrapping, sticky header clipping section headings (scroll-margin-top),
+favicon 404 (now an inline data-URI SVG), header balance + tagline.
+The demo video was re-recorded against the new UI as
+`video-work/ghostledger-demo-v2.mp4` (115.5 s, 1280x720, H.264 + AAC),
+frame-checked at 8/25/50/66/96/112 s. Vercel redeployed 2026-12-01;
+public URL https://ghostledger-kiro.vercel.app/ returns HTTP 200 with the
+new UI (verified by curl: new header markup + scroll-margin-top in CSS).
